@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Entornos virtuales
+venv/
+.env
+
+# Archivos de datos y configuraciones sensibles
+.env
+*.sqlite3
+
+# PDFs generados y base de datos vectorial
+chroma_db/
+
+# Historial de chat y carritos de usuario
+chat_history_*.json
+carrito_*.json
+
+# Archivos de sistema
+.DS_Store
