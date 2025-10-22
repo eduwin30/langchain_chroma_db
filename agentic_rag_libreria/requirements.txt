@@ -1,0 +1,5 @@
+langchain
+chromadb
+langchain-google-genai
+tiktoken
+python-dotenv

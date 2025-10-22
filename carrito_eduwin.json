@@ -1,0 +1,42 @@
+[
+  {
+    "nombre": "Cuaderno A4 Liso",
+    "marca": "Artesco",
+    "descripcion": "Cuaderno A4 liso, 80 hojas, tapa flexible.",
+    "precio": "10.90",
+    "stock": "19",
+    "categoria": "Cuadernos"
+  },
+  {
+    "nombre": "Lapicero Azul",
+    "marca": "Faber-Castell",
+    "descripcion": "Lapicero azul, cuerpo transparente.",
+    "precio": "1.50",
+    "stock": "49",
+    "categoria": "Lapiceros"
+  },
+  {
+    "nombre": "Lapicero Azul",
+    "marca": "Bic",
+    "descripcion": "Lapicero de tinta azul, punta fina.",
+    "precio": "1.20",
+    "stock": "7",
+    "categoria": "Lapiceros"
+  },
+  {
+    "nombre": "Hojas Bond A4 (100)",
+    "marca": "Double A",
+    "descripcion": "Paquete de 100 hojas bond blancas A4.",
+    "precio": "7.00",
+    "stock": "20",
+    "categoria": "Hojas"
+  },
+  {
+    "nombre": "Cinta de Embalaje",
+    "marca": "3M",
+    "descripcion": "Cinta de embalaje extra fuerte, 50m.",
+    "precio": "5.20",
+    "stock": "7",
+    "categoria": "Cintas"
+  }
+]
